@@ -1,0 +1,26 @@
+﻿<Page x:Class="Epenseproject.ExpenseReportpage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Epenseproject"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="ExpenseReportpage" Background="BurlyWood">
+    <StackPanel>
+    <Grid>
+        <Label Style="{StaticResource lable}"  Margin="220,10,258,370" FontSize="40" FontWeight="Black">Expense Report</Label>
+        <Label Style="{StaticResource lable}"   FontSize="30" Margin="141,89,530,320" FontWeight="Black">Name:</Label>
+        <Label Name="step1" Margin="305,94,306,317" Content="{Binding Names}" Style="{StaticResource lable}" FontSize="30" Foreground="Black" FontWeight="Black"></Label>
+        <Label  Style="{StaticResource lable}" Foreground="White"  FontSize="30" Margin="156,144,442,265" FontWeight="Black">Department:</Label>
+            <Label Name="step2" Margin="381,142,163,268" Style="{StaticResource lable}"  Foreground="Black" FontSize="30" FontWeight="Black" RenderTransformOrigin="0.289,0.667"></Label>
+
+        <DataGrid Margin="156,260,383,47" Name="expensedata">
+           
+        </DataGrid>
+            <Button Margin="493,358,116,47" FontSize="35" Name="modify" FontWeight="Black" Content="Modfiy" Click="modify_Click" Background="Black" Foreground="White"/>
+          
+
+        </Grid>
+    </StackPanel>
+</Page>
